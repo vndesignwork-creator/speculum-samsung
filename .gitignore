@@ -1,0 +1,13 @@
+# Ficheiros do sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Pastas de IDE e Editores
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
