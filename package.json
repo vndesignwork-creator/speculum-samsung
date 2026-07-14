@@ -1,0 +1,12 @@
+{
+  "name": "speculum-samsung",
+  "version": "1.0.0",
+  "description": "Speculum Samsung Landing Page",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo \"Isto é um site estático. Sem servidor Node.js necessário.\"",
+    "build": "echo \"Site estático pronto para deploy.\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
