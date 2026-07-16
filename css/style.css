@@ -173,13 +173,16 @@ svg{display:block}
 .cta-lead{color:var(--muted);max-width:40em;margin:0 auto 2.4rem}
 .contact-cards{display:flex;gap:1.4rem;justify-content:center;flex-wrap:wrap}
 .contact-card{display:flex;align-items:center;gap:1.1rem;text-align:left;background:#fff;border:1px solid var(--border);
-  border-radius:var(--radius);padding:1.3rem 1.6rem;min-width:300px;transition:.25s;box-shadow:var(--shadow)}
+  border-radius:var(--radius);padding:1.3rem 1.6rem;min-width:min(300px,100%);max-width:100%;
+  transition:.25s;box-shadow:var(--shadow)}
 .contact-card:hover{transform:translateY(-4px);border-color:var(--blue);box-shadow:var(--shadow-lg)}
 .contact-ic{flex:0 0 auto;width:54px;height:54px;border-radius:13px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center}
 .contact-ic svg{width:28px;height:28px}
-.contact-meta{display:flex;flex-direction:column;flex:1}
+/* min-width:0 permite ao bloco encolher; sem isto o email transborda o cartão */
+.contact-meta{display:flex;flex-direction:column;flex:1;min-width:0}
 .contact-label{font-size:.8rem;font-weight:500;color:var(--muted)}
-.contact-value{font-size:1.18rem;font-weight:700;color:var(--navy)}
+.contact-value{font-size:clamp(1rem,2.6vw,1.18rem);font-weight:700;color:var(--navy);
+  overflow-wrap:anywhere;line-height:1.25}
 .contact-arrow{width:20px;height:20px;color:var(--blue);opacity:0;transform:translate(-4px,4px);transition:.25s}
 .contact-card:hover .contact-arrow{opacity:1;transform:none}
 
