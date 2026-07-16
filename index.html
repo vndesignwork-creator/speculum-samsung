@@ -196,7 +196,10 @@
           <li>MV-Flow™ — microvascularização sem contraste</li>
           <li>Mais de uma dezena de ferramentas de IA</li>
         </ul>
-        <button class="btn btn-primary sm" data-modal="r20">Ver ficha técnica</button>
+        <div class="model-actions">
+          <button class="btn btn-primary sm" data-modal="r20-radiologia">Ficha Radiologia</button>
+          <button class="btn btn-outline sm" data-modal="r20">Ficha Reumatologia</button>
+        </div>
       </div>
     </article>
   </div>
@@ -213,40 +216,67 @@
     </div>
     <div class="tech-grid">
       <div class="tech-card reveal">
+        <div class="tech-media"><img src="assets/img/features/crystal.png" alt="Crystal Architecture" loading="lazy"></div>
         <span class="tech-ic"><svg viewBox="0 0 24 24"><path d="M6 3h12l3 6-9 12L3 9l3-6Z"/><path d="M3 9h18M9 3l3 18M15 3l-3 18"/></svg></span>
         <h4>Crystal Architecture™</h4>
         <p>Beamforming avançado e processamento de imagem para uma imagem mais limpa, uniforme e com maior penetração.</p>
         <button class="tech-more" data-modal="crystal">Ver detalhes <svg viewBox="0 0 24 24" class="ic-sm"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
       <div class="tech-card reveal">
+        <div class="tech-media"><img src="assets/img/features/harmonic.jpg" alt="3.ª harmónica" loading="lazy"></div>
         <span class="tech-ic"><svg viewBox="0 0 24 24"><path d="M2 12c1.6 0 1.6-6 3.2-6S6.8 18 8.4 18 10 6 11.6 6s1.6 6 3.2 6"/><path d="M14.8 12c1.6 0 1.6-4 3.2-4S19.6 16 21.2 16" opacity=".55"/></svg></span>
         <h4>3.ª Harmónica</h4>
         <p>Bordos mais definidos e menos ruído — delimitar melhor as margens de uma lesão muda decisões clínicas.</p>
         <button class="tech-more" data-modal="harmonic">Ver detalhes <svg viewBox="0 0 24 24" class="ic-sm"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
       <div class="tech-card reveal">
+        <div class="tech-media"><img src="assets/img/features/mvflow.png" alt="MV-Flow" loading="lazy"></div>
         <span class="tech-ic"><svg viewBox="0 0 24 24"><path d="M3 8.5c3-2.2 6 2.2 9 0s6-2.2 9 0M3 15.5c3-2.2 6 2.2 9 0s6-2.2 9 0"/></svg></span>
         <h4>MV-Flow™</h4>
         <p>Visualiza microvascularização e fluxos lentos sem necessidade de contraste, com elevada sensibilidade.</p>
         <button class="tech-more" data-modal="mvflow">Ver detalhes <svg viewBox="0 0 24 24" class="ic-sm"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
       <div class="tech-card reveal">
+        <div class="tech-media"><img src="assets/img/features/ia.jpg" alt="Inteligência artificial" loading="lazy"></div>
         <span class="tech-ic"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><circle cx="12" cy="12" r="1.7"/><path d="M10 7V4M14 7V4M10 20v-3M14 20v-3M7 10H4M7 14H4M20 10h-3M20 14h-3"/></svg></span>
         <h4>Inteligência Artificial</h4>
         <p>Mais de uma dezena de ferramentas que medem automaticamente, identificam estruturas e reduzem variabilidade.</p>
         <button class="tech-more" data-modal="ia">Ver detalhes <svg viewBox="0 0 24 24" class="ic-sm"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
       <div class="tech-card reveal">
+        <div class="tech-media"><img src="assets/img/features/nervetrack.png" alt="NerveTrack" loading="lazy"></div>
         <span class="tech-ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="13" r="6"/><path d="M11 10v6M8 13h6"/><path d="M21 3l-5.5 5.5"/></svg></span>
         <h4>NerveTrack™ &amp; NeedleMate+™</h4>
         <p>Deteção de nervos por IA em tempo real e realce da agulha para procedimentos ecoguiados mais seguros.</p>
         <button class="tech-more" data-modal="nerve">Ver detalhes <svg viewBox="0 0 24 24" class="ic-sm"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
       <div class="tech-card reveal">
+        <div class="tech-media"><img src="assets/img/features/shearwave.png" alt="S-Shearwave" loading="lazy"></div>
         <span class="tech-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/><path d="M6.8 6.8a8 8 0 0 0 0 10.4M17.2 6.8a8 8 0 0 1 0 10.4"/><path d="M4 4a12 12 0 0 0 0 16M20 4a12 12 0 0 1 0 16" opacity=".5"/></svg></span>
         <h4>S-Shearwave Imaging™</h4>
         <p>Avaliação não invasiva e quantitativa da rigidez dos tecidos — follow-up objetivo, em números.</p>
         <button class="tech-more" data-modal="shearwave">Ver detalhes <svg viewBox="0 0 24 24" class="ic-sm"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-media"><img src="assets/img/features/ceus.jpg" alt="Ecografia com contraste" loading="lazy"></div>
+        <span class="tech-ic"><svg viewBox="0 0 24 24"><path d="M12 3s5.5 5.6 5.5 9.5a5.5 5.5 0 0 1-11 0C6.5 8.6 12 3 12 3Z"/><path d="M8.5 13.5c1.2 1.2 5.8 1.2 7 0"/><circle cx="12" cy="16" r="1"/></svg></span>
+        <h4>Ecografia com Contraste</h4>
+        <p>MV CEUS com TOA — mapa a cores do momento em que o contraste chega a cada zona da lesão.</p>
+        <button class="tech-more" data-modal="ceus">Ver detalhes <svg viewBox="0 0 24 24" class="ic-sm"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-media"><img src="assets/img/features/figado.jpg" alt="Avaliação hepática" loading="lazy"></div>
+        <span class="tech-ic"><svg viewBox="0 0 24 24"><path d="M4 8.5c2.5-3 8-3 10 0 1.5 2.2 4 1.5 5.5.5"/><path d="M4 8.5c0 6 3.5 10 8 10 3.5 0 5.5-2.5 6-5.5"/><path d="M10 12.5c1.5 1 3 1 4.5 0"/></svg></span>
+        <h4>Avaliação Hepática</h4>
+        <p>Live LiverAssist, quantificação de rigidez e apoio à avaliação de esteatose e fibrose.</p>
+        <button class="tech-more" data-modal="figado">Ver detalhes <svg viewBox="0 0 24 24" class="ic-sm"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <div class="tech-card reveal">
+        <div class="tech-media"><img src="assets/img/features/imagem.png" alt="Panoramic+" loading="lazy"></div>
+        <span class="tech-ic"><svg viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="12" rx="4"/><path d="M12 15v6M9.5 21h5"/><path d="M9.5 7h5M9.5 10h5"/></svg></span>
+        <h4>Imagem, Workflow e Sondas</h4>
+        <p>EzStructure™, HQ-Vision™, Panoramic+™ e a sonda endocavitária mais pequena do mercado.</p>
+        <button class="tech-more" data-modal="imagem">Ver detalhes <svg viewBox="0 0 24 24" class="ic-sm"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
     </div>
   </div>
@@ -407,8 +437,24 @@
     </div>
   </div>
 
+  <div id="src-r20-radiologia">
+    <div class="md-head"><span class="md-tag">Radiologia · Imagiologia</span><h3 class="md-title">Samsung R20 — Radiologia</h3>
+      <p class="md-anchor">Confiança diagnóstica em todos os doentes, sem abdicar de produtividade.</p></div>
+    <p class="md-intro">Na radiologia, o desafio já não é fazer exames — é garantir confiança diagnóstica mesmo nos casos mais difíceis, mantendo o ritmo do serviço. O R20 é a plataforma premium da Samsung para essa exigência.</p>
+    <div class="md-grid">
+      <div class="md-block"><h4>Posicionamento</h4>
+        <ul><li>Imagem de alta definição</li><li>IA aplicada ao exame</li><li>Rapidez e precisão diagnóstica</li><li>Plataforma que continua a evoluir</li></ul></div>
+      <div class="md-block"><h4>Áreas de aplicação</h4>
+        <ul><li>Abdominal e hepática (esteatose e fibrose)</li><li>Mama e tiroide</li><li>Vascular e carótida</li><li>Músculo-esquelética</li></ul></div>
+      <div class="md-block"><h4>Ferramentas diferenciadoras</h4>
+        <ul><li>MV-Flow™ e MV CEUS com TOA (contraste)</li><li>S-Shearwave™ com EzSWI™</li><li>AbdomenAssist™, Live LiverAssist e BreastAssist</li><li>Bowel, Bladder, Prostate e UterineAssist</li></ul></div>
+      <div class="md-block"><h4>Exame e conforto</h4>
+        <ul><li>EzStructure™ — otimização 2D num toque</li><li>Sonda endocavitária mais pequena do mercado</li><li>Design validado ergonomicamente</li></ul></div>
+    </div>
+  </div>
+
   <div id="src-r20">
-    <div class="md-head"><span class="md-tag">Radiologia · Reumatologia</span><h3 class="md-title">Samsung R20</h3>
+    <div class="md-head"><span class="md-tag">Reumatologia</span><h3 class="md-title">Samsung R20 — Reumatologia</h3>
       <p class="md-anchor">Ver o que o Power Doppler não mostra.</p></div>
     <p class="md-intro">A plataforma premium mais avançada da Samsung — uma nova geração de imagem, com beamforming baseado em software e inteligência artificial.</p>
     <div class="md-grid">
@@ -431,6 +477,7 @@
   <div id="src-crystal">
     <div class="md-head"><span class="md-tag">Tecnologia</span><h3 class="md-title">Crystal Architecture™</h3>
       <p class="md-anchor">O coração da qualidade de imagem Samsung.</p></div>
+    <img class="md-hero" src="assets/img/features/crystal.png" alt="Crystal Architecture" loading="lazy">
     <p class="md-intro">A arquitetura de imagem que combina hardware e software para uma imagem de excelência.</p>
     <div class="md-grid">
       <div class="md-block"><h4>Três pilares</h4>
@@ -445,6 +492,7 @@
   <div id="src-harmonic">
     <div class="md-head"><span class="md-tag">Tecnologia</span><h3 class="md-title">3.ª Harmónica</h3>
       <p class="md-anchor">Ver melhor as margens muda decisões clínicas.</p></div>
+    <img class="md-hero" src="assets/img/features/harmonic.jpg" alt="3.ª harmónica" loading="lazy">
     <p class="md-intro">Utiliza ecos mais avançados do sinal, mantendo a penetração e melhorando a definição. Disponível no R20.</p>
     <div class="md-grid">
       <div class="md-block"><h4>Benefícios</h4>
@@ -457,6 +505,7 @@
   <div id="src-mvflow">
     <div class="md-head"><span class="md-tag">Tecnologia</span><h3 class="md-title">MV-Flow™</h3>
       <p class="md-anchor">Microvascularização e fluxos lentos — sem contraste.</p></div>
+    <img class="md-hero" src="assets/img/features/mvflow.png" alt="MV-Flow" loading="lazy">
     <p class="md-intro">Tecnologia Doppler avançada que visualiza fluxos sanguíneos lentos, muitas vezes indetetáveis com Doppler cor ou power convencionais.</p>
     <div class="md-grid">
       <div class="md-block"><h4>Vantagens</h4>
@@ -471,6 +520,7 @@
   <div id="src-ia">
     <div class="md-head"><span class="md-tag">Tecnologia</span><h3 class="md-title">Inteligência Artificial</h3>
       <p class="md-anchor">A tecnologia ao serviço da produtividade e da confiança.</p></div>
+    <img class="md-hero" src="assets/img/features/ia.jpg" alt="Inteligência artificial" loading="lazy">
     <p class="md-intro">Mais de uma dezena de ferramentas que medem automaticamente, identificam estruturas e apoiam a decisão — em tempo real, durante o exame.</p>
     <div class="md-grid">
       <div class="md-block"><h4>Assistentes de exame</h4>
@@ -483,6 +533,7 @@
   <div id="src-nerve">
     <div class="md-head"><span class="md-tag">Tecnologia</span><h3 class="md-title">NerveTrack™ &amp; NeedleMate+™</h3>
       <p class="md-anchor">Procedimentos ecoguiados mais seguros e precisos.</p></div>
+    <img class="md-hero" src="assets/img/features/nervetrack.png" alt="NerveTrack" loading="lazy">
     <p class="md-intro">Deteção de nervos por IA em tempo real e realce da agulha durante a intervenção.</p>
     <div class="md-grid">
       <div class="md-block"><h4>NerveTrack™</h4>
@@ -496,9 +547,64 @@
     </div>
   </div>
 
+  <div id="src-ceus">
+    <div class="md-head"><span class="md-tag">Tecnologia · Radiologia</span><h3 class="md-title">Ecografia com Contraste — MV CEUS com TOA</h3>
+      <p class="md-anchor">Uma nova dimensão na imagiologia com contraste.</p></div>
+    <img class="md-hero" src="assets/img/features/ceus.jpg" alt="Ecografia com contraste" loading="lazy">
+    <p class="md-intro">O MV CEUS combina a sensibilidade do MV-Flow™ com agentes de contraste, para uma visualização microvascular ainda mais detalhada — com a funcionalidade TOA (Time of Arrival).</p>
+    <div class="md-grid">
+      <div class="md-block"><h4>O que faz o TOA</h4>
+        <p>Cria um mapa codificado por cores que mostra o momento em que o contraste chega a cada zona da lesão.</p>
+        <ul><li>Evidencia padrões de perfusão e realce precoce</li><li>Informação visual e objetiva sobre a hemodinâmica</li><li>Maior confiança na análise de lesões</li></ul></div>
+      <div class="md-block"><h4>Porque importa</h4>
+        <p>Muitos serviços já usam ecografia com contraste para reduzir exames mais invasivos e de custo elevado.</p>
+        <ul><li>Apoia a distinção entre lesões benignas e malignas</li><li>Complementa o MV-Flow™ sem contraste</li><li>Alternativa a modalidades mais dispendiosas</li></ul></div>
+    </div>
+  </div>
+
+  <div id="src-figado">
+    <div class="md-head"><span class="md-tag">Tecnologia · Radiologia</span><h3 class="md-title">Avaliação Hepática</h3>
+      <p class="md-anchor">Esteatose e fibrose — de forma não invasiva e quantificada.</p></div>
+    <img class="md-hero" src="assets/img/features/figado.jpg" alt="Avaliação hepática" loading="lazy">
+    <p class="md-intro">O R20 reúne ferramentas para a avaliação do fígado, da deteção em tempo real à quantificação objetiva.</p>
+    <div class="md-grid">
+      <div class="md-block"><h4>Live LiverAssist</h4>
+        <p>Funcionalidade de IA (Deep Learning) que deteta, em tempo real, áreas de interesse durante a avaliação hepática.</p>
+        <ul><li>Assinala a localização das lesões</li><li>Reduz o risco de omissão de áreas suspeitas</li><li>Menor variabilidade entre utilizadores</li></ul></div>
+      <div class="md-block"><h4>Quantificação</h4>
+        <p>Avaliação não invasiva da rigidez e da gordura hepática.</p>
+        <ul><li>S-Shearwave™ — rigidez em kPa ou m/s</li><li>Apoio à avaliação de esteatose e fibrose</li><li>Seguimento longitudinal comparável</li></ul></div>
+      <div class="md-block"><h4>AbdomenAssist™</h4>
+        <p>Automatiza medições em ecografia abdominal.</p>
+        <ul><li>Medições mais consistentes</li><li>Menos passos manuais durante o exame</li><li>Fluxo de trabalho simplificado</li></ul></div>
+    </div>
+  </div>
+
+  <div id="src-imagem">
+    <div class="md-head"><span class="md-tag">Tecnologia · Radiologia</span><h3 class="md-title">Imagem, Workflow e Sondas</h3>
+      <p class="md-anchor">Otimizar o exame, não só a imagem.</p></div>
+    <img class="md-hero" src="assets/img/features/imagem.png" alt="Panoramic+" loading="lazy">
+    <p class="md-intro">Ferramentas que aceleram e uniformizam o exame, e hardware pensado para o conforto do doente.</p>
+    <div class="md-grid">
+      <div class="md-block"><h4>EzStructure™</h4>
+        <p>Otimização 2D da região de interesse com um único toque, sem afinação manual contínua.</p>
+        <ul><li>Presets Abdómen, Mama, Tiroide e MSK</li><li>Imagem adequada mais depressa</li><li>Mais consistência entre exames e utilizadores</li></ul></div>
+      <div class="md-block"><h4>HQ-Vision™</h4>
+        <p>Reduz a desfocagem natural da imagem ecográfica e melhora a definição das estruturas.</p>
+        <ul><li>Melhor definição em estruturas superficiais</li><li>Imagem mais limpa e objetiva</li><li>Menos ajustes durante o exame</li></ul></div>
+      <div class="md-block"><h4>Panoramic+™</h4>
+        <p>Campo visual alargado por composição automática de frames.</p>
+        <ul><li>Toda a extensão de um tendão ou músculo numa imagem</li><li>Documentação mais completa para arquivo</li><li>Avaliação de continuidade da estrutura</li></ul></div>
+      <div class="md-block"><h4>Sonda endocavitária</h4>
+        <p>A mais pequena do mercado, exclusiva da Samsung.</p>
+        <ul><li>Mantém a qualidade de imagem e o ângulo de abertura</li><li>Reduz significativamente o desconforto do doente</li><li>Sonda mini LM3-22 para pequenas articulações</li></ul></div>
+    </div>
+  </div>
+
   <div id="src-shearwave">
     <div class="md-head"><span class="md-tag">Tecnologia</span><h3 class="md-title">S-Shearwave Imaging™</h3>
       <p class="md-anchor">Follow-up objetivo — a rigidez em números.</p></div>
+    <img class="md-hero" src="assets/img/features/shearwave.png" alt="S-Shearwave" loading="lazy">
     <p class="md-intro">Elastografia por onda de corte: avalia e quantifica a rigidez dos tecidos de forma não invasiva (kPa ou m/s).</p>
     <div class="md-grid">
       <div class="md-block"><h4>Como funciona</h4>
